@@ -1,0 +1,88 @@
+2: Hospital & Patient
+Create the following classes and attributes:
+Hospital
+hospitalId - int
+hospitalName - String
+Patient
+patientId - int
+name - String
+disease - String
+billAmount - double
+hospital - Hospital
+(All the above attributes should be private. Write getters, setters, and parameterized constructors as required.)
+
+Create a class MyClass with the main method.
+Implement the following two static methods in the MyClass class.
+
+countPatientsByDisease method:
+
+This method will take an array of Patient objects and a String parameter (disease) as input parameters.
+This method will calculate and return the count of Patients who are suffering from the given disease (String parameter passed).
+If no Patient is found with the given disease in the array of Patient objects, then the method should return 0.
+
+findSecondHighestBillPatient method:
+
+This method will take an array of Patient objects as an input parameter.
+This method will find and return the Patient object having the second highest billAmount from the array of Patient objects, considering only those Patients whose billAmount is greater than 0.
+If there are fewer than two Patients with billAmount greater than 0, then the method should return null.
+
+Note:
+All the searches should be case sensitive.
+Assume that all billAmount values are unique.
+
+Output Conditions:
+For countPatientsByDisease method:
+The main method should print the returned count as it is if the returned value is greater than 0.
+If the returned value is 0, then it should print:
+No patients found
+
+
+For findSecondHighestBillPatient method:
+The main method should print the patientId and name from the returned object if the returned value is not null.
+If the returned value is null, then it should print:
+Not enough patients
+
+
+Input:
+Before calling these static methods in the main method, use Scanner object to read the values of four Patient objects referring attributes in the above-mentioned sequence.
+For each Patient:
+hospitalId
+hospitalName
+patientId
+name
+disease
+billAmount
+After reading all Patient details, read the value of disease (String) for searching.
+
+Sample Input:
+201
+Apollo
+1001
+Ravi
+Fever
+5000
+202
+KIMS
+1002
+Sita
+Covid
+15000
+201
+Apollo
+1003
+Arjun
+Fever
+8000
+203
+AIIMS
+1004
+Neha
+Flu
+0
+Fever
+
+
+Sample Output:
+2
+1001
+Ravi

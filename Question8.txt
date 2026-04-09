@@ -1,0 +1,85 @@
+Question: Online Course Management System
+
+Create a class Instructor with attributes instructorId (int) and instructorName (String).
+Create another class Course with attributes courseId (int), courseName (String), category (String), price (double), rating (double) and instructor (Instructor).
+
+Develop a business class Solution and implement the following methods:
+
+The method getTopRatedCoursesByCategory should accept a list of Course objects, a category and a minimum rating. It must return all courses that belong to the given category and have rating greater than or equal to the specified value. The category comparison should be case-insensitive.
+
+The resulting list should be sorted in descending order of rating. If two courses have the same rating, sort them in ascending order of price. If no matching courses are found, print:
+"No courses found for the given category and rating"
+
+The method applyDiscountAndFilterExpensiveCourses should accept a list of Course objects, an instructor name, a discount percentage and a minimum price. It must find all courses taught by the given instructor (case-insensitive comparison).
+
+For each matching course, apply the discount using:
+Discounted Price = Price - (Price * discount / 100)
+
+After applying the discount, return only those courses whose updated price is greater than or equal to the given minimum price. The final list should be sorted alphabetically by course name.
+
+If no such courses are found, print:
+"No courses available after applying discount"
+
+Assume that each instructor teaches only one course.
+
+Input Format
+
+The first line contains an integer representing the number of records.
+For each record, input should be provided in the following order:
+instructorId, instructorName, courseId, courseName, category, price, rating.
+
+After all records, input the category and minimum rating for the first method.
+Then input instructor name, discount percentage and minimum price for the second method.
+
+Sample Input
+
+5
+301
+John Smith
+41
+Java Basics
+Programming
+500.0
+4.5
+302
+Alice Brown
+42
+UI Design
+Design
+400.0
+4.2
+303
+John Smith
+43
+Advanced Java
+Programming
+800.0
+4.8
+304
+Mark Lee
+44
+Photoshop Mastery
+Design
+700.0
+4.6
+305
+John Smith
+45
+Spring Boot
+Programming
+900.0
+4.7
+Programming
+4.6
+John Smith
+10
+600
+
+Sample Output
+
+InstructorName: John Smith, CourseName: Advanced Java, Rating: 4.8, Price: 800.0
+InstructorName: John Smith, CourseName: Spring Boot, Rating: 4.7, Price: 900.0
+
+Filtered Courses after Discount:
+InstructorName: John Smith, CourseName: Advanced Java, Updated Price: 720.0
+InstructorName: John Smith, CourseName: Spring Boot, Updated Price: 810.0

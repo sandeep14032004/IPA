@@ -1,0 +1,97 @@
+Create the following classes and attributes:
+Course
+courseId - int
+courseName - String
+duration - int
+Student
+studentId - int
+name - String
+marks - double
+course - Course
+(All the above attributes should be private. Write getters, setters, and parameterized constructors as required.)
+
+Create a class MyClass with the main method.
+Implement the following two static methods in the MyClass class.
+
+findStudentsByCourseName method:
+
+This method will take an array of Student objects and a String parameter (courseName) as input parameters.
+This method will find and return the list of Students who belong to the given course name (String parameter passed).
+If no Students are found in the given course name from the array of Student objects, then the method should return null.
+
+findTopScoringStudent method:
+
+This method will take an array of Student objects as an input parameter.
+This method will find and return the Student object having the highest marks from the array of Student objects.
+If the array of Student objects is empty, then the method should return null.
+
+Note:
+All the searches should be case sensitive.
+Assume that no two Students have the same marks.
+
+Output Conditions:
+For findStudentsByCourseName method:
+The main method should print the studentId and name of each returned Student.
+If the returned value is null, then it should print:
+Course not found
+
+
+For findTopScoringStudent method:
+The main method should print the studentId and name from the returned object if the returned value is not null.
+If the returned value is null, then it should print:
+No students available
+
+
+Input:
+Before calling these static methods in the main method, use Scanner object to read the values of four Student objects referring attributes in the above-mentioned sequence.
+For each Student:
+courseId
+courseName
+duration
+studentId
+name
+marks
+After reading all Student details, read the value of courseName (String) for searching.
+
+Sample Input:
+101
+Java
+6
+1001
+Rahul
+85.5
+102
+Python
+4
+1002
+Anita
+92.0
+101
+Java
+6
+1003
+Kiran
+78.0
+103
+C++
+5
+1004
+Sneha
+88.5
+Java
+
+
+Sample Output:
+1001
+Rahul
+1003
+Kiran
+1002
+Anita
+
+
+✅ Explanation:
+First method → Students in Java → Rahul & Kiran
+Second method → Highest marks → Anita
+
+
